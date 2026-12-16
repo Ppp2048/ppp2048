@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `1` merged upstream · `15` active in review across `5` external repositories · `45` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `1` merged upstream · `15` active in review across `5` external repositories · `43` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
