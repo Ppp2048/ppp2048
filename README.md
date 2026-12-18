@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `1` merged upstream · `15` active in review across `5` external repositories · `46` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `1` merged upstream · `16` active in review across `6` external repositories · `47` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -127,19 +127,20 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **google/adk-go** | feat(runner,launcher): close shared plugins on shutdown and honor PluginConfig.CloseTimeout | [#3012](https://github.com/google/adk-go/pull/3012) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google-gemini/gemini-cli** | fix(cli): clear terminal scrollback buffer on /clear | [#30862](https://github.com/google-gemini/gemini-cli/pull/30862) | `2026-12-16` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google-gemini/gemini-cli** | fix(core): preserve relative dedent in edit applyIndentation | [#30861](https://github.com/google-gemini/gemini-cli/pull/30861) | `2026-12-16` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | feat(google-auth): support ID tokens for external_account credentials with impersonation | [#19549](https://github.com/googleapis/google-cloud-python/pull/19549) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | feat(google-cloud-monitoring): support monitoring.regex.full_match in label filters | [#19547](https://github.com/googleapis/google-cloud-python/pull/19547) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **comet-ml/opik** | [issue-10345] [SDK] fix: flag incomplete failed_count when evaluate_resume reconstructs prior items | [#10392](https://github.com/comet-ml/opik/pull/10392) | `2026-12-15` | <img src="https://img.shields.io/badge/Draft-6e7681?style=flat-square&logo=github&logoColor=white" alt="Draft" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 10 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 11 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **comet-ml/opik** | [issue-10240] [SDK] fix: track sync wrappers over async functions by actual return value | [#10391](https://github.com/comet-ml/opik/pull/10391) | `2026-12-15` | <img src="https://img.shields.io/badge/Draft-6e7681?style=flat-square&logo=github&logoColor=white" alt="Draft" /> |
+| **comet-ml/opik** | [issue-10345] [SDK] fix: flag incomplete failed_count when evaluate_resume reconstructs prior items | [#10392](https://github.com/comet-ml/opik/pull/10392) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **comet-ml/opik** | [issue-10240] [SDK] fix: track sync wrappers over async functions by actual return value | [#10391](https://github.com/comet-ml/opik/pull/10391) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-python** | sdk: fall back to inline shutdown in concurrent multi-processors | [#6071](https://github.com/open-telemetry/opentelemetry-python/pull/6071) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | refactor(gapic-generator): deduplicate sync/async prep_wrapped_messages and transport method wrapping | [#19545](https://github.com/googleapis/google-cloud-python/pull/19545) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | fix(gapic-generator): allow trailing '/**' in RoutingParameter to match ':verb' suffix | [#19513](https://github.com/googleapis/google-cloud-python/pull/19513) | `2026-12-13` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
