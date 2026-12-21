@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `2` merged upstream · `19` active in review across `7` external repositories · `54` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `3` merged upstream · `18` active in review across `7` external repositories · `54` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -117,6 +117,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 | Repository | Contribution Highlight | Pull Request | Merged Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **comet-ml/opik** | [issue-10345] [SDK] fix: flag incomplete failed_count when evaluate_resume reconstructs prior items | [#10392](https://github.com/comet-ml/opik/pull/10392) | `2026-12-21` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **open-telemetry/opentelemetry-python** | opentelemetry-exporter-otlp-proto-grpc: bind test server to ephemeral 127.0.0.1 port | [#6052](https://github.com/open-telemetry/opentelemetry-python/pull/6052) | `2026-12-19` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 | **comet-ml/opik** | [issue-10088] [SDK] fix: support Crew.kickoff_for_each input and output tracking | [#10200](https://github.com/comet-ml/opik/pull/10200) | `2026-12-10` | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" /> |
 
@@ -135,7 +136,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 | **google/adk-go** | feat(runner,launcher): close shared plugins on shutdown and honor PluginConfig.CloseTimeout | [#3012](https://github.com/google/adk-go/pull/3012) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 14 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 13 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
@@ -144,7 +145,6 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 | **google-gemini/gemini-cli** | fix(core): preserve relative dedent in edit applyIndentation | [#30861](https://github.com/google-gemini/gemini-cli/pull/30861) | `2026-12-16` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | feat(google-auth): support ID tokens for external_account credentials with impersonation | [#19549](https://github.com/googleapis/google-cloud-python/pull/19549) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | feat(google-cloud-monitoring): support monitoring.regex.full_match in label filters | [#19547](https://github.com/googleapis/google-cloud-python/pull/19547) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **comet-ml/opik** | [issue-10345] [SDK] fix: flag incomplete failed_count when evaluate_resume reconstructs prior items | [#10392](https://github.com/comet-ml/opik/pull/10392) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **comet-ml/opik** | [issue-10240] [SDK] fix: track sync wrappers over async functions by actual return value | [#10391](https://github.com/comet-ml/opik/pull/10391) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-python** | sdk: fall back to inline shutdown in concurrent multi-processors | [#6071](https://github.com/open-telemetry/opentelemetry-python/pull/6071) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | refactor(gapic-generator): deduplicate sync/async prep_wrapped_messages and transport method wrapping | [#19545](https://github.com/googleapis/google-cloud-python/pull/19545) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
