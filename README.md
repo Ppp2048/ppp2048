@@ -254,10 +254,7 @@ Additional builds and experiments — more side projects coming soon. Click any 
 ### Contribution Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ppp2048&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ppp2048&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
-  <br /><br />
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Ppp2048&theme=tokyonight&hide_border=true&card_width=520" alt="GitHub Contribution Streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Ppp2048&card_width=540&border_radius=10&background=0F172A&border=334155&stroke=1E293B&ring=38BDF8&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Contribution Streak" />
 </div>
 
 ---
