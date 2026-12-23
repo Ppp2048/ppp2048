@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `3` merged upstream · `18` active in review across `7` external repositories · `55` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `3` merged upstream · `21` active in review across `8` external repositories · `58` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -129,18 +129,21 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **PostHog/posthog** | fix(cymbal): include message when frames are unusable and skip type-only matching | [#150536](https://github.com/PostHog/posthog/pull/150536) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **hashicorp/terraform** | internal/logging: clean up plugin clients on panic exit | [#39650](https://github.com/hashicorp/terraform/pull/39650) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **PostHog/posthog** | fix(insights): keep long SQL breakdown tag close button visible | [#150532](https://github.com/PostHog/posthog/pull/150532) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(feature-flags): warn on ingestion-filtered auto-captured person properties | [#150503](https://github.com/PostHog/posthog/pull/150503) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(insights): preserve saved insights list back link in breadcrumbs | [#150502](https://github.com/PostHog/posthog/pull/150502) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **open-telemetry/opentelemetry-python** | fix(sdk): guard LogRecordProcessor exceptions in MultiLogRecordProcessor | [#6102](https://github.com/open-telemetry/opentelemetry-python/pull/6102) | `2026-12-19` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **PostHog/posthog** | fix(replay): size replayed canvas images from layout dimensions under CSS transforms | [#150483](https://github.com/PostHog/posthog/pull/150483) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **google/adk-go** | feat(runner,launcher): close shared plugins on shutdown and honor PluginConfig.CloseTimeout | [#3012](https://github.com/google/adk-go/pull/3012) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 13 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 16 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **open-telemetry/opentelemetry-python** | fix(sdk): guard LogRecordProcessor exceptions in MultiLogRecordProcessor | [#6102](https://github.com/open-telemetry/opentelemetry-python/pull/6102) | `2026-12-19` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **PostHog/posthog** | fix(replay): size replayed canvas images from layout dimensions under CSS transforms | [#150483](https://github.com/PostHog/posthog/pull/150483) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **google/adk-go** | feat(runner,launcher): close shared plugins on shutdown and honor PluginConfig.CloseTimeout | [#3012](https://github.com/google/adk-go/pull/3012) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google-gemini/gemini-cli** | fix(cli): clear terminal scrollback buffer on /clear | [#30862](https://github.com/google-gemini/gemini-cli/pull/30862) | `2026-12-16` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google-gemini/gemini-cli** | fix(core): preserve relative dedent in edit applyIndentation | [#30861](https://github.com/google-gemini/gemini-cli/pull/30861) | `2026-12-16` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **googleapis/google-cloud-python** | feat(google-auth): support ID tokens for external_account credentials with impersonation | [#19549](https://github.com/googleapis/google-cloud-python/pull/19549) | `2026-12-15` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
