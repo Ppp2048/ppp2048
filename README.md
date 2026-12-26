@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `3` merged upstream · `21` active in review across `8` external repositories · `58` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `3` merged upstream · `23` active in review across `9` external repositories · `60` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -129,18 +129,20 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **google/adk-python** | feat(tools,flows): add per-tool replay policy for LlmAgent resume | [#8969](https://github.com/google/adk-python/pull/8969) | `2026-12-26` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **google/adk-python** | fix(cli): ignore forwarding headers in request origin check | [#8968](https://github.com/google/adk-python/pull/8968) | `2026-12-26` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(cymbal): include message when frames are unusable and skip type-only matching | [#150536](https://github.com/PostHog/posthog/pull/150536) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **hashicorp/terraform** | internal/logging: clean up plugin clients on panic exit | [#39650](https://github.com/hashicorp/terraform/pull/39650) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(insights): keep long SQL breakdown tag close button visible | [#150532](https://github.com/PostHog/posthog/pull/150532) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **PostHog/posthog** | fix(feature-flags): warn on ingestion-filtered auto-captured person properties | [#150503](https://github.com/PostHog/posthog/pull/150503) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **PostHog/posthog** | fix(insights): preserve saved insights list back link in breadcrumbs | [#150502](https://github.com/PostHog/posthog/pull/150502) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 16 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 18 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **PostHog/posthog** | fix(feature-flags): warn on ingestion-filtered auto-captured person properties | [#150503](https://github.com/PostHog/posthog/pull/150503) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
+| **PostHog/posthog** | fix(insights): preserve saved insights list back link in breadcrumbs | [#150502](https://github.com/PostHog/posthog/pull/150502) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-python** | fix(sdk): guard LogRecordProcessor exceptions in MultiLogRecordProcessor | [#6102](https://github.com/open-telemetry/opentelemetry-python/pull/6102) | `2026-12-19` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(replay): size replayed canvas images from layout dimensions under CSS transforms | [#150483](https://github.com/PostHog/posthog/pull/150483) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google/adk-go** | feat(runner,launcher): close shared plugins on shutdown and honor PluginConfig.CloseTimeout | [#3012](https://github.com/google/adk-go/pull/3012) | `2026-12-18` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
