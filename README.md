@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=140&section=header&text=Pabak%20Prasanna%20Pany&fontSize=40&fontColor=ffffff&fontAlignY=45" width="100%" alt="Header" />
 
 <a href="https://github.com/Ppp2048">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=40&lines=AI+Systems+%26+Multi-Agent+Pipelines;Coding-Agent+Evaluation+%26+Deterministic+Guardrails;Data+Engineering+%26+Geospatial+Intelligence;Open+Source+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=40&lines=AI+Systems+%26+Multi-Agent+Pipelines;Coding-Agent+Evaluation+%26+Deterministic+Guardrails;Data+Engineering+%26+Geospatial+Intelligence;Three.js+%2B+120+Hz+Physics+Browser+Game+Engine;Open+Source+Contributor" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -44,7 +44,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 | **[Syntact TalentEngine](https://github.com/Ppp2048/Syntact-TalentEngine)** | CPU-optimized candidate ranking pipeline scoring **100,000 candidates** via 384-dim `all-MiniLM-L6-v2` embeddings + 21 behavioral intent features with LightGBM LambdaMART (**NDCG@10 of 1.0000**), dynamic 10×10,000 query groups, honeypot sweep, PII anonymisation, and `.npy` caching (5.8 h first run → <1 s rerun). |
 | **[GeoProduct Engineer](https://github.com/Ppp2048/geoproduct-engineer-skill)** | Open-source (`Apache-2.0`) evidence-tracked geodata toolkit featuring a **21-tool MCP server**, **11 agent workflows**, and an **18-stage resumable pipeline engine** tested across Linux, macOS, and Windows (Python 3.12–3.14) where every value and building match carries explicit provenance. |
 
-**Merged upstream:** [Comet Opik #10200](https://github.com/comet-ml/opik/pull/10200) · **Active in review:** [Google Gemini CLI](https://github.com/google-gemini/gemini-cli/pull/30862), [Google Cloud Python](https://github.com/googleapis/google-cloud-python/pull/19549), [OpenTelemetry Python](https://github.com/open-telemetry/opentelemetry-python/pull/6071), and [Qdrant](https://github.com/qdrant/qdrant/pull/11848).
+**Merged upstream:** [Comet Opik #10200](https://github.com/comet-ml/opik/pull/10200), [Comet Opik #10392](https://github.com/comet-ml/opik/pull/10392), and [OpenTelemetry Python #6052](https://github.com/open-telemetry/opentelemetry-python/pull/6052) · **Also built:** [**Dimension Racer**](https://github.com/Ppp2048/dimension-racer) ([Play Live](https://dimension-racer.leaflessmacaw256.chatgpt.site/) — 6-world Three.js + Jolt Physics racing game).
 
 ---
 
@@ -171,7 +171,40 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 ### Side Projects
 
-Additional builds and experiments — more side projects coming soon. Click any card to inspect architecture and metrics:
+Additional builds and experiments — click any card to launch the live build or inspect architecture and metrics:
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://dimension-racer.leaflessmacaw256.chatgpt.site/">
+        <img src="assets/dimension-racer.jpg" width="100%" alt="Dimension Racer — Play 6-World 3D Browser Racing Game Live" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <p>
+        <b><a href="https://github.com/Ppp2048/dimension-racer">Dimension Racer</a></b> · <code>Three.js · TypeScript · Jolt Physics · WebGL 2</code>
+      </p>
+      <p>
+        A browser-only 3D dimensional racing game with <b>six seamlessly connected worlds</b> (Valdora → Celestial Divide → Glitched Reality → Unfinished World → Lost Ages → Living Wilds), <b>ten playable cars</b>, custom engine audio, and a QR-paired phone controller.
+      </p>
+      <p>
+        <a href="https://dimension-racer.leaflessmacaw256.chatgpt.site/"><img src="https://img.shields.io/badge/PLAY_LIVE-World_Tour-ff4522?style=flat-square&logo=googlechrome&logoColor=white" alt="Play Live" /></a>
+        <a href="https://github.com/Ppp2048/dimension-racer"><img src="https://img.shields.io/badge/GitHub-Source_%26_Tour-181717?style=flat-square&logo=github&logoColor=white" alt="Dimension Racer Repo" /></a>
+        <a href="https://github.com/Ppp2048/dimension-racer/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-8957e5?style=flat-square&logo=git&logoColor=white" alt="v1.0.0" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>Architecture &amp; Engineering Highlights — Dimension Racer</summary>
+<br />
+
+- **Continuous 6-World Loop:** Fixed 120 Hz Jolt vehicle simulation with raycast suspension, wall containment, and zero-reload WebGL frame handoffs carrying forward speed, gear, RPM, and engine sound across portals (Bifrost, black-hole space flight, clock-tower vault, and the Sphinx).
+- **10-Car Fleet &amp; 8 Bespoke Cockpits:** Porsche 911 Turbo S, Obsidian GT, Koenigsegg Carbon, 1969 Mustang Mach 1, Pagani Zonda R, GR Supra Widebody, Aventador Roadster, Mercedes-AMG GT3, All-Terrain Hybrid, and Ferrari Daytona SP3 — packed with Meshoptimizer (`32.8%` size reduction) and layered `AudioWorklet` + WAV crossfade engine audio.
+- **QR Phone Controller:** Pair a smartphone over Wi-Fi via QR code for landscape steering, pedals, lights, and live engine revving (`T` / `Test sound`).
+
+</details>
 
 **[Pixel Hyderabad (`pixelhyd`)](https://github.com/Ppp2048/pixelhyd)** · `React 19 · MapLibre GL · TypeScript · Python` · [Live Map](https://pixelhyd.pages.dev) — Isometric 2:1 dimetric pixel-art map of Hyderabad generated purely from OpenStreetMap and Overture Maps data.
 
@@ -247,7 +280,7 @@ Additional builds and experiments — more side projects coming soon. Click any 
 
 #### AI/ML, APIs & Full-Stack
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,flask,nextjs,react,nodejs,tailwind" alt="AI/ML and Full-Stack" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi,flask,nextjs,react,nodejs,tailwind,threejs" alt="AI/ML and Full-Stack" />
 </a>
 
 #### Databases, Cloud & DevOps
