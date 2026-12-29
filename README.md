@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `3` merged upstream · `26` active in review across `10` external repositories · `65` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `3` merged upstream · `25` active in review across `9` external repositories · `68` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -136,13 +136,12 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 | **google/adk-python** | fix(cli): ignore forwarding headers in request origin check | [#8968](https://github.com/google/adk-python/pull/8968) | `2026-12-26` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 21 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 20 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **PostHog/posthog** | fix(cymbal): include message when frames are unusable and skip type-only matching | [#150536](https://github.com/PostHog/posthog/pull/150536) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **hashicorp/terraform** | internal/logging: clean up plugin clients on panic exit | [#39650](https://github.com/hashicorp/terraform/pull/39650) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(insights): keep long SQL breakdown tag close button visible | [#150532](https://github.com/PostHog/posthog/pull/150532) | `2026-12-23` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(feature-flags): warn on ingestion-filtered auto-captured person properties | [#150503](https://github.com/PostHog/posthog/pull/150503) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **PostHog/posthog** | fix(insights): preserve saved insights list back link in breadcrumbs | [#150502](https://github.com/PostHog/posthog/pull/150502) | `2026-12-20` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
