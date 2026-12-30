@@ -107,7 +107,7 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 <!-- PR_SUMMARY_LINE_START -->
 
-> **Live Tracker:** `3` merged upstream · `29` active in review across `11` external repositories · `85` total PRs authored on GitHub *(auto-synced every 6h)*
+> **Live Tracker:** `3` merged upstream · `30` active in review across `11` external repositories · `95` total PRs authored on GitHub *(auto-synced every 6h)*
 
 <!-- PR_SUMMARY_LINE_END -->
 
@@ -129,18 +129,19 @@ I’m a final-year B.Tech Computer Science student at KIIT (graduating 2027, CGP
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **pydantic/logfire** | fix(openai): record computer_call, apply_patch_call, and shell_call in Responses API | [#3128](https://github.com/pydantic/logfire/pull/3128) | `2026-12-30` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-go-contrib** | detectors/aws/lambda: capture aws.lambda.instance.initialization_type | [#10661](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10661) | `2026-12-30` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-python** | [SDK] feat: add ReadableSpan.from_json and ReadableSpan.from_dict | [#6203](https://github.com/open-telemetry/opentelemetry-python/pull/6203) | `2026-12-30` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **open-telemetry/opentelemetry-python-genai** | feat(claude-agent-sdk): report tool_calls and inference_calls metrics on invoke_agent | [#1444](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1444) | `2026-12-30` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google/adk-go** | fix(telemetrytest): preserve sibling span export order on equal start times | [#3335](https://github.com/google/adk-go/pull/3335) | `2026-12-30` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
-| **pydantic/logfire** | feat(auto-trace): support extract_args and record_return in install_auto_tracing | [#3096](https://github.com/pydantic/logfire/pull/3096) | `2026-12-27` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 
 <details>
-<summary><b>Show More Upstream Contributions (Expand 24 Additional Open PRs)</b></summary>
+<summary><b>Show More Upstream Contributions (Expand 25 Additional Open PRs)</b></summary>
 <br />
 
 | Repository | Contribution Highlight | Pull Request | Opened Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **pydantic/logfire** | feat(auto-trace): support extract_args and record_return in install_auto_tracing | [#3096](https://github.com/pydantic/logfire/pull/3096) | `2026-12-27` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **pydantic/logfire** | feat(query-client): add configured logfire.query_client and logfire.async_query_client | [#3095](https://github.com/pydantic/logfire/pull/3095) | `2026-12-27` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **pydantic/logfire** | fix(pydantic): do not record @validate_call function exceptions as validation errors | [#3094](https://github.com/pydantic/logfire/pull/3094) | `2026-12-27` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
 | **google/adk-python** | feat(tools,flows): add per-tool replay policy for LlmAgent resume | [#8969](https://github.com/google/adk-python/pull/8969) | `2026-12-26` | <img src="https://img.shields.io/badge/In_Review-38bdf8?style=flat-square&logo=github&logoColor=white" alt="In Review" /> |
