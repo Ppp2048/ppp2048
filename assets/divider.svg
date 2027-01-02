@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" role="img" aria-label="Animated spacetime horizon divider">
+  <title>Divider</title>
+  <defs>
+    <linearGradient id="divTrack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="82%" stop-color="#EA580C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#FBBF24" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="8" x2="880" y2="8" stroke="url(#divTrack)" stroke-width="1.5"/>
+  <rect x="-180" y="6.8" width="180" height="2.4" rx="1.2" fill="url(#pulseBeam)">
+    <animate attributeName="x" values="-180;900" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="220" cy="8" r="2" fill="#7DD3FC"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="450" cy="8" r="2.4" fill="#FBBF24"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="680" cy="8" r="2" fill="#FB923C"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.9s" begin="1.5s" repeatCount="indefinite"/></circle>
+</svg>

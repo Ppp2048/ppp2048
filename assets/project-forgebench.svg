@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="title desc">
+  <title id="title">01 / BENCHMARK ENGINE — ForgeBench</title>
+  <desc id="desc">Animated illustration of ForgeBench turning pinned repositories into Harbor coding-agent tasks with regression gates.</desc>
+  <defs>
+    <linearGradient id="fbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="60%" stop-color="#0C1422"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </linearGradient>
+    <linearGradient id="fbLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="fbGlow"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="236" rx="20" fill="url(#fbBg)" stroke="#233657" stroke-width="1.8"/>
+  <ellipse cx="725" cy="120" rx="190" ry="125" fill="url(#fbGlow)"/>
+  <path d="M24 36 H54 M24 36 V66 M876 204 H846 M876 204 V174" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+
+  <!-- Left Info -->
+  <text x="50" y="50" fill="#38BDF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3">01 / CODING-AGENT BENCHMARK</text>
+  <text x="48" y="102" fill="#F8FAFC" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="34" font-weight="800">ForgeBench</text>
+  <text x="50" y="138" fill="#CBD5E1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">Pinned repos → Harbor tasks with fail-closed regression gates.</text>
+  <text x="50" y="170" fill="#34D399" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.8">5/5 CLICK PACKAGES · 21 HARBOR TRIALS · 2,461 CASES EACH</text>
+  <text x="50" y="192" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2">PYTHON · HARBOR · DOCKER · PYTEST · AST</text>
+  <path d="M50 208 H495" stroke="url(#fbLine)" stroke-width="2" stroke-dasharray="14 8">
+    <animate attributeName="stroke-dashoffset" values="0;-44" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Right Animated Verification Diagram -->
+  <g transform="translate(555 38)" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="308" height="164" rx="14" fill="#060B14" stroke="#1E293B" stroke-width="1.4"/>
+
+    <!-- Pipeline Nodes -->
+    <rect x="18" y="20" width="76" height="34" rx="8" fill="#0F1D36" stroke="#38BDF8"/>
+    <text x="56" y="41" text-anchor="middle" fill="#E2E8F0" font-size="10.5" font-weight="700">PIN SHA</text>
+
+    <rect x="116" y="20" width="76" height="34" rx="8" fill="#0F1D36" stroke="#F59E0B"/>
+    <text x="154" y="41" text-anchor="middle" fill="#E2E8F0" font-size="10.5" font-weight="700">HARBOR</text>
+
+    <rect x="214" y="20" width="76" height="34" rx="8" fill="#0F1D36" stroke="#34D399"/>
+    <text x="252" y="41" text-anchor="middle" fill="#E2E8F0" font-size="10.5" font-weight="700">AUDIT</text>
+
+    <path d="M94 37 H116 M192 37 H214" stroke="#38BDF8" stroke-width="2"/>
+    <circle r="3.5" fill="#38BDF8">
+      <animateMotion path="M56 37 L252 37" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Gate Check Rows -->
+    <rect x="18" y="72" width="272" height="34" rx="8" fill="#0B1B18" stroke="#34D399" stroke-opacity="0.6"/>
+    <circle cx="34" cy="89" r="5" fill="#34D399"><animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="48" y="93" fill="#A7F3D0" font-size="11">REF PATCH: 2,434 / 2,434 → REWARD 1.0</text>
+
+    <rect x="18" y="114" width="272" height="34" rx="8" fill="#230E16" stroke="#F43F5E" stroke-opacity="0.7"/>
+    <circle cx="34" cy="131" r="5" fill="#F43F5E"><animate attributeName="r" values="3.5;6;3.5" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="48" y="135" fill="#FECDD3" font-size="11">PLAUSIBLE TRAP: -463 REGR → REWARD 0</text>
+  </g>
+</svg>

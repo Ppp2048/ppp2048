@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ppp2048 Singularity &amp; Pulsar Core</title>
+  <desc id="desc">Animated pulsar and gravitational orbit illustration in deep space gold, steel, and Cherenkov blue.</desc>
+  <defs>
+    <clipPath id="cardClip"><rect width="240" height="240" rx="18"/></clipPath>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#05080F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="50%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="240" height="240" fill="#05080F"/>
+    <rect x="1" y="1" width="238" height="238" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Deep-Space Starfield (Zero Purple) -->
+    <circle cx="28" cy="34" r="1.1" fill="#94A3B8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="196" cy="40" r="1.3" fill="#7DD3FC"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.7s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="44" cy="198" r="1.2" fill="#FBBF24"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="204" cy="186" r="1.0" fill="#FB923C"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="22" r="1.0" fill="#E2E8F0"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.5s" begin="1.8s" repeatCount="indefinite"/></circle>
+
+    <!-- Shooting Meteor / Photon Packet -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7;0.76;0.86;1" dur="7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;160 65;160 65" keyTimes="0;0.7;0.86;1" dur="7s" repeatCount="indefinite"/>
+      <rect x="-15" y="24" width="42" height="1.5" rx="0.75" fill="url(#shoot)" transform="rotate(22 25 24)"/>
+    </g>
+
+    <!-- Floating Singularity Group -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.5s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      <circle cx="120" cy="116" r="88" fill="url(#coreGlow)">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Concentric Keplerian Rings -->
+      <circle cx="120" cy="116" r="74" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="120" cy="116" r="74" fill="none" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.6" stroke-dasharray="14 12">
+        <animateTransform attributeName="transform" type="rotate" from="0 120 116" to="360 120 116" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="120" cy="116" r="54" fill="none" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 9">
+        <animateTransform attributeName="transform" type="rotate" from="360 120 116" to="0 120 116" dur="16s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Tilted Relativistic Orbits -->
+      <ellipse cx="120" cy="116" rx="86" ry="26" fill="none" stroke="url(#ringGrad)" stroke-opacity="0.78" stroke-width="1.7" transform="rotate(-22 120 116)"/>
+      <ellipse cx="120" cy="116" rx="86" ry="26" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" transform="rotate(26 120 116)"/>
+
+      <!-- Traveling Orbiting Masses -->
+      <g transform="rotate(-22 120 116)">
+        <circle r="4" fill="#FFFBEB">
+          <animateMotion path="M206 116 A86 26 0 1 0 34 116 A86 26 0 1 0 206 116" dur="5.0s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g transform="rotate(26 120 116)">
+        <circle r="3.5" fill="#F97316">
+          <animateMotion path="M34 116 A86 26 0 1 1 206 116 A86 26 0 1 1 34 116" dur="6.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Schwarzschild Horizon Inner Core -->
+      <circle cx="120" cy="116" r="30" fill="#000000" stroke="#FBBF24" stroke-width="2"/>
+      <circle cx="120" cy="116" r="24" fill="#030508" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="120" y="120" text-anchor="middle" fill="#FFFBEB" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">P2048</text>
+    </g>
+
+    <!-- Footer Pill -->
+    <rect x="30" y="205" width="180" height="22" rx="11" fill="#0A0F1A" stroke="#1E293B" stroke-width="1"/>
+    <text x="120" y="220" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">ORBIT · KERNEL · 3D</text>
+  </g>
+</svg>

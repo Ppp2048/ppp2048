@@ -103,7 +103,7 @@ def format_merged_row(pr):
     url = pr["url"]
     num = pr["number"]
     date = pr["closedAt"][:10] if pr.get("closedAt") else "N/A"
-    badge = '<img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white" alt="Merged" />'
+    badge = '<img src="https://img.shields.io/badge/Merged-d97706?style=flat-square&logo=git&logoColor=white" alt="Merged" />'
     return f"| **{repo}** | {title} | [#{num}]({url}) | `{date}` | {badge} |"
 
 
@@ -219,7 +219,7 @@ def sync_all(repo_dir=None):
         os.path.join(badges_dir, "merged-prs.json"),
         "Merged Upstream PRs",
         f"{len(merged_prs)} merged",
-        "8957e5",
+        "d97706",
         logo="git",
     )
     changed |= write_badge_json(

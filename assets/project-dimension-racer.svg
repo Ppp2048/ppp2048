@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
+  <title id="title">Dimension Racer — 6-World Continuous Tour Telemetry</title>
+  <desc id="desc">Animated circuit diagram of Dimension Racer's six continuous worlds, 120 Hz Jolt physics, and ten-car fleet.</desc>
+  <defs>
+    <linearGradient id="drBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070B"/>
+      <stop offset="55%" stop-color="#0D111A"/>
+      <stop offset="100%" stop-color="#170B08"/>
+    </linearGradient>
+    <linearGradient id="drTrack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#FFFBEB"/>
+      <stop offset="70%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FF4D2E"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="186" rx="18" fill="url(#drBg)" stroke="#334155" stroke-width="1.5"/>
+  <path d="M22 34 V20 H36 M864 20 H878 V34 M22 156 V170 H36 M864 170 H878 V156" fill="none" stroke="#FF4D2E" stroke-width="2.2"/>
+
+  <!-- Header Labels -->
+  <text x="44" y="42" fill="#FF6B4A" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.8">FEATURED GAME  //  6 WORLDS · 10 CARS · ZERO LOADING SCREENS</text>
+  <text x="856" y="42" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.8">120 HZ JOLT PHYSICS</text>
+
+  <!-- Continuous 6-World Loop Track -->
+  <path id="tourPath" d="M105 94 C105 64, 795 64, 795 94 C795 124, 105 124, 105 94 Z" fill="none" stroke="#1E293B" stroke-width="10"/>
+  <path d="M105 94 C105 64, 795 64, 795 94 C795 124, 105 124, 105 94 Z" fill="none" stroke="url(#drTrack)" stroke-width="2.6" stroke-dasharray="14 8">
+    <animate attributeName="stroke-dashoffset" values="0;-44" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Moving Racer Telemetry Dot -->
+  <circle r="6" fill="#FF4D2E" stroke="#FFFFFF" stroke-width="1.8">
+    <animateMotion path="M105 94 C105 64, 795 64, 795 94 C795 124, 105 124, 105 94 Z" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 6 World Portal Nodes -->
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">
+    <circle cx="135" cy="76" r="7" fill="#0B1325" stroke="#38BDF8" stroke-width="2.2"/>
+    <text x="135" y="61" fill="#E2E8F0" font-size="11" font-weight="700">01 VALDORA</text>
+
+    <circle cx="380" cy="69" r="7" fill="#0B1325" stroke="#60A5FA" stroke-width="2.2"/>
+    <text x="380" y="55" fill="#E2E8F0" font-size="11" font-weight="700">02 CELESTIAL</text>
+
+    <circle cx="640" cy="72" r="7" fill="#0B1325" stroke="#FBBF24" stroke-width="2.2"/>
+    <text x="640" y="57" fill="#E2E8F0" font-size="11" font-weight="700">03 GLITCHED</text>
+
+    <circle cx="760" cy="108" r="7" fill="#0B1325" stroke="#F43F5E" stroke-width="2.2"/>
+    <text x="760" y="133" fill="#E2E8F0" font-size="11" font-weight="700">04 UNFINISHED</text>
+
+    <circle cx="490" cy="119" r="7" fill="#0B1325" stroke="#F59E0B" stroke-width="2.2"/>
+    <text x="490" y="142" fill="#E2E8F0" font-size="11" font-weight="700">05 LOST AGES</text>
+
+    <circle cx="235" cy="115" r="7" fill="#0B1325" stroke="#34D399" stroke-width="2.2"/>
+    <text x="235" y="139" fill="#E2E8F0" font-size="11" font-weight="700">06 LIVING WILDS</text>
+  </g>
+
+  <!-- Telemetry Footer Pills -->
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">
+    <rect x="44" y="154" width="165" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="126" y="169" text-anchor="middle">THREE.JS + WEBGL 2</text>
+
+    <rect x="224" y="154" width="190" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="319" y="169" text-anchor="middle">MESHOPT -32.8% FLEET</text>
+
+    <rect x="429" y="154" width="210" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="534" y="169" text-anchor="middle">AUDIOWORKLET + WAV</text>
+
+    <rect x="654" y="154" width="202" height="22" rx="6" fill="#FF4D2E" fill-opacity="0.16" stroke="#FF4D2E"/>
+    <text x="755" y="169" text-anchor="middle" fill="#FF8A70" font-weight="700">QR PHONE CONTROLLER</text>
+  </g>
+</svg>
